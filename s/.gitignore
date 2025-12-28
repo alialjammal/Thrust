@@ -1,0 +1,12 @@
+
+Assets/AmplifyColor/
+Assets/AmplifyShaderEditor/
+Assets/AmplifyShaderEditor.meta
+Assets/AmplifyColor.meta
+Library/
+Temp/
+Mods/
+Logs/
+Builds/
+Exports/
+obj/

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f9f4380d1898fd43a9255b3e1e1d0e0, type: 3}
+  m_Name: ModMenuSettings
+  m_EditorClassIdentifier: 
+  path: none
+  menuContentPanel: {fileID: 0}
+  modItemPrefab: {fileID: 11484330, guid: 47e9c5d23f6e1984e84773e6d6c51372, type: 3}
+  browserSkin: {fileID: 11400000, guid: 07c1616acb3e05d4789781b38d6ab800, type: 2}
+  screenCollider: {fileID: 1857814920869559642, guid: dd2a12ab94c25e048aabe8b4b51de5d8, type: 3}
